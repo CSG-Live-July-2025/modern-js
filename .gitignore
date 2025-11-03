@@ -1,0 +1,22 @@
+# Node modules
+node_modules/
+
+# Build output (Webpack dist folder)
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables (if using dotenv later)
+.env
+
+# Mac system files (if you're on macOS)
+.DS_Store
+
+# vscode settings (optional — only if you don't want to share workspace settings)
+.vscode/
+
+# Cache
+.cache/
